@@ -5,11 +5,27 @@
 @media(max-width:760px){.container{width:min(100% - 34px,600px)}.header-inner{width:calc(100% - 30px);align-items:center}.menu-toggle{display:block}.primary-nav{display:none;flex-direction:column;align-items:stretch;width:100%;padding:8px 0 12px}.primary-nav.open{display:flex}.primary-nav a{font-size:14px;padding:10px 12px}.page-hero{padding:70px 0 88px;min-height:460px}.hero-bottom{justify-content:flex-start;overflow:auto;white-space:nowrap;font-size:11px}.section{padding:60px 0}.split,.contact-layout{grid-template-columns:1fr;gap:32px}.card-grid,.community-grid,.three-values{grid-template-columns:1fr}.community-art{height:160px}.cta-row{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr;gap:25px}.footer-bottom{flex-direction:column}.stat-grid{grid-template-columns:repeat(2,1fr)}.programme-explorer{grid-template-columns:1fr}.programme-tabs{display:flex;overflow:auto;padding-bottom:7px}.programme-tab{min-width:190px}.programme-detail{padding:23px}.steps{grid-template-columns:1fr}.involve-grid{grid-template-columns:1fr}.place-panel{grid-template-columns:55px 1fr;padding:20px}.place-number{font-size:27px}.bar-row{grid-template-columns:80px 1fr 55px;gap:8px;font-size:11px}.quote-panel{padding:27px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-/* Official supplied Limani Kwande logo */
-.brand-logo{display:block;width:118px;height:68px;object-fit:contain;border-radius:8px;background:#061323}
-.footer-brand .brand-logo{width:135px;height:90px}
+/* Official Limani Kwande logo — transparent PNG, enlarged to read clearly */
+.brand-logo{
+  display:block;
+  width:160px;
+  height:106px;
+  object-fit:contain;
+  object-position:left center;
+  background:transparent;
+  border:0;
+  border-radius:0;
+  filter:drop-shadow(0 2px 5px rgba(10,45,75,.10));
+}
+.brand{gap:14px}
+.header-inner{min-height:112px}
+.footer-brand .brand-logo{width:160px;height:106px;object-position:left center;filter:none}
 .footer-contact-person{display:block;color:#c1d0da;font-size:12px;margin:8px 0}
-@media(max-width:760px){.brand-logo{width:102px;height:59px}.footer-brand .brand-logo{width:125px;height:82px}}
+@media(max-width:760px){
+  .header-inner{min-height:94px}
+  .brand-logo{width:138px;height:92px}
+  .footer-brand .brand-logo{width:145px;height:96px}
+}
 
 /* Membership application */
 .contact-form{max-width:900px;margin:0 auto;display:grid;gap:18px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.contact-form label{display:grid;gap:7px;font-weight:600;color:#173b62}.contact-form input:not([type=checkbox]),.contact-form select,.contact-form textarea{width:100%;padding:12px 13px;border:1px solid #c7d5e2;border-radius:8px;background:#fff;color:#19344e;font:inherit}.contact-form fieldset{border:1px solid #c7d5e2;border-radius:10px;padding:16px}.contact-form legend{font-weight:700;color:#155a9b;padding:0 6px}.check-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.contact-form .check-grid label,.contact-form .consent{display:flex;align-items:flex-start;gap:9px;font-weight:400}.contact-form input[type=checkbox]{margin-top:4px;accent-color:#18844b}.hp-field{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}#membership-result{font-weight:600;color:#155a9b}.contact-form button{justify-self:start}@media(max-width:650px){.form-grid,.check-grid{grid-template-columns:1fr}}
